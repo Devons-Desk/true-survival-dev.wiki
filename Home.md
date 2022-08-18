@@ -2,7 +2,7 @@ True Survival Mode can be experienced in many different ways. Other than the com
 
 | New Survival | New Mechanics | Other |
 | --- | --- | --- |
-| Getting Started | Reworked Bosses | Mob Loot |
+| [Getting Started](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started) | Reworked Bosses | Mob Loot |
 | Healing | Custom Crafting | Structure Loot |
 | Hunger Taxes | Nomads | Recipes |
 | Healing | Loot Bundles | Fishing Trophies |
