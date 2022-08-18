@@ -9,3 +9,5 @@ Torch acquisition has been altered to give tiered progression in your ability to
 | #1: Campfire | Campfires are important in True Survival for several reasons. In the case of lighting, you can convert sticks and wooden tools into single torches. | Stick, Wooden Pickaxe, Wooden Sword, Wooden Axe, Wooden Shovel, Wooden Hoe |
 | #2: Kindling | The second torch tier requires iron and/or automation. The normal torch recipe has a new ingredient category added: Kindling. Use shears to collect your first Kindling.  | Grass, Seagrass, Paper, Moss Carpet, Vines, Ferns, Dried Kelp |
 | #3: Fire Charge| Multiply your usual torch income with fire charges. Fire charges are now dropped from Blazes [more info here], as well as getting extra fire charges from Piglin bartering. | Fire Charge |
+
+Many things have also been heavily edited to include various bonus light sources. This includes chest loot, Loot Bundles, and Nomad kits (click for more info).
