@@ -1,29 +1,15 @@
-Welcome to the true-survival-dev wiki! (Under Construction)
-# INDEX
-## **New Progression**:
-1.  Getting Started
-2.  Healing & Hunger
-3.  Lighting
-4.  Iron
-5.  Woodcutting
-6.  End Progression
+True Survival Mode can be experienced in many different ways. Other than the comprehensive 100+ feature gamemode experience, you can install legacy versions, customize your True Survival with individual feature modules, and use/disuse the optional resource pack.
 
-## **New Mechanics**:
-1.  Cravings
-2.  Reworked Bosses
-3.  Custom Crafting
-4.  Nomads
-5.  Illager Converting
-6.  Gilded Bartering
-7.  Endchanting
-8.  Fishtraps
-9.  Soul Wells
-10. Pig Poop
+| New Survival | New Mechanics | Other |
+| --- | --- | --- |
+| Getting Started | Reworked Bosses | Mob Loot |
+| Healing | Custom Crafting | Structure Loot |
+| Hunger Taxes | Nomads | Recipes |
+| Healing | Loot Bundles | Fishing Trophies |
+| Lighting | Illager Converting | Creative Tools |
+| Iron | Gilded Bartering | Useful Tags |
+| Woodcutting | Endchanting | |
+| End Progression | Fishtraps | |
+| | Soul Wells | |
+| | Pig Poop | |
 
-## **Other**:
-1.  Mob Loot
-2.  Structure Loot
-3.  Recipes
-4.  Fishing Trophies
-5.  Creative/Admin Tools
-6.  Useful Tags
