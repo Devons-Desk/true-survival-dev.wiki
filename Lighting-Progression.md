@@ -1,6 +1,7 @@
 True Survival Mode also reworks lighting and lighting progression. The player will have to upgrade their lighting tech, just as they upgrade their tools. Additionally, mobs and other mechanics will fight and interact with the lighting systems and their function as defense.
  
 **Torch Progression**
+
 Torch acquisition has been altered to give tiered progression in your ability to use defensive lighting. Your ability to defend your area and claim ‘territory’ will depend on your progression and thought towards your own lighting. 
 
 | Progression Tier + Method | Description | Requirements |
