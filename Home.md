@@ -10,6 +10,6 @@ True Survival Mode can be experienced in many different ways. Other than the com
 | [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | Gilded Bartering | Useful Tags |
 | [Woodcutting](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) | Endchanting | |
 | [Armor](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) | Fishtraps | |
-| End Progression | Soul Wells | |
+| [End Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) | Soul Wells | |
 | | Pig Poop | |
 
