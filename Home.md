@@ -2,7 +2,7 @@ True Survival Mode can be experienced in many different ways. Other than the com
 
 # **Index**
 
-| --New Survival-- | --New Mechanics-- | --Other-- |
+| --New Survival-- | --Other Mechanics-- | --Misc.-- |
 | --- | --- | --- |
 | [Getting Started](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started) | Custom Crafting | Mob Loot |
 | [Healing](https://github.com/Devons-Desk/true-survival-dev/wiki/Healing) | Reworked Bosses | Structure Loot |
