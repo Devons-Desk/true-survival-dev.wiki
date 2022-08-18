@@ -1,6 +1,7 @@
-Upon waking up from sleep in True Survival, you’ll be granted a craving lasting the entire day. The Cravings system provides incentive to diversify your farming, and participate in the wide array of food items Minecraft has to offer!
+**Upon waking up from sleep in True Survival, you’ll be granted a craving lasting the entire day. The Cravings system provides incentive to diversify your farming, and participate in the wide array of food items Minecraft has to offer!**
 
 A Craving will present you with one of seven Craving categories. These categories contain all the food in Minecraft, with some foods overlapping into multiple. Cravings will last until the next night, upon fulfilling your current craving, or going to sleep to replace it with a new one. Fulfilling a craving will grant 32 experience points and 7 minutes of strength potion effect.
+
 (Has compatibility with foods from Create, foods from Farmer’s Delight, and grants sanity bonuses upon fulfillment with the Manic datapack.)
 
 | Cravings Categories | Valid Fulfillments |
