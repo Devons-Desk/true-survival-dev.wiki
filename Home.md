@@ -6,10 +6,10 @@ True Survival Mode can be experienced in many different ways. Other than the com
 | [Healing](https://github.com/Devons-Desk/true-survival-dev/wiki/Healing) | Custom Crafting | Structure Loot |
 | [Hunger Taxes](https://github.com/Devons-Desk/true-survival-dev/wiki/Hunger-Taxes) | Nomads | Recipes |
 | [Cravings](https://github.com/Devons-Desk/true-survival-dev/wiki/Cravings) | Loot Bundles | Fishing Trophies |
-| [Lighting Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting-Progression) | Illager Converting | Creative Tools |
-| [Lighting Interactions](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting-Interactions) | Gilded Bartering | Useful Tags |
-| [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | Endchanting | |
-| Woodcutting | Fishtraps | |
-| End Progression | Soul Wells | |
+| [Lighting](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting) | Illager Converting | Creative Tools |
+| [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | Gilded Bartering | Useful Tags |
+| Woodcutting | Endchanting | |
+| End Progression | Fishtraps | |
+|  | Soul Wells | |
 | | Pig Poop | |
 
