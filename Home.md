@@ -8,7 +8,7 @@ True Survival Mode can be experienced in many different ways. Other than the com
 | [Cravings](https://github.com/Devons-Desk/true-survival-dev/wiki/Cravings) | Loot Bundles | Fishing Trophies |
 | [Lighting](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting) | Illager Converting | Creative Tools |
 | [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | Gilded Bartering | Useful Tags |
-| Woodcutting | Endchanting | |
+| [Woodcutting](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) | Endchanting | |
 | End Progression | Fishtraps | |
 |  | Soul Wells | |
 | | Pig Poop | |
