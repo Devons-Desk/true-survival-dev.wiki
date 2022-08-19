@@ -5,8 +5,8 @@ True Survival Mode can be experienced in many different ways. Other than the com
 | --New Survival-- | --Other Mechanics-- | --Misc.-- |
 | --- | --- | --- |
 | [Getting Started](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started) | [Custom Crafting](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) | Mob Loot |
-| [Healing](https://github.com/Devons-Desk/true-survival-dev/wiki/Healing) | Reworked Bosses | Structure Loot |
-| [Hunger Taxes](https://github.com/Devons-Desk/true-survival-dev/wiki/Hunger-Taxes) | Nomads | Recipes |
+| [Healing](https://github.com/Devons-Desk/true-survival-dev/wiki/Healing) | Nomads | Structure Loot |
+| [Hunger Taxes](https://github.com/Devons-Desk/true-survival-dev/wiki/Hunger-Taxes) | Reworked Bosses | Recipes |
 | [Cravings](https://github.com/Devons-Desk/true-survival-dev/wiki/Cravings) | Loot Bundles | Fishing Trophies |
 | [Lighting](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting) | Illager Converting | Creative Tools |
 | [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | Gilded Bartering | Useful Tags |
