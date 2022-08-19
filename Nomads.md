@@ -7,4 +7,19 @@ You can communicate with Nomads using goat horns. Whenever you sound a horn, all
 | --- | --- | --- | --- |
 | Spelunker | Spelunkers are underground explorers. They wear a lantern on their head. | Spelunkers mimic the spawning of bats, only being found in Overworld caves. | |
 | Strider Jockey | Strider Jockeys roam the Nether. They wear a warped mushroom on their head. | Strider Jockeys mimic the spawning of lava-based nether mobs. They'll be found in lava lakes or basalt deltas. | |
-| Voyager | Voyagers traverse the End. They wear a glass casing around their head. | Voyagers mimic the spawning of natural endermen. They'll be found on endstone anywhere in the End dimension. | |
+| Voyager | Voyagers traverse the End. They wear a glass casing around their head. | Voyagers mimic the spawning of natural endermen. They'll be found on endstone anywhere in the End dimension. | | 
+
+
+# **Spelunker**
+
+| Sell #1 | Sell #2 | Buy |
+| --- | --- | --- |
+| 12 Iron Nuggets | - | 1 Emerald |
+# **Strider Jockey**
+
+| Sell #1 | Sell #2 | Buy |
+| --- | --- | --- |
+
+# **Voyager**
+| Sell #1 | Sell #2 | Buy |
+| --- | --- | --- |
