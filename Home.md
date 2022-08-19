@@ -14,4 +14,3 @@ True Survival Mode can be experienced in many different ways. Other than the com
 | [Armor](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) | Fishtraps | - |
 | [End Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) | Soul Wells | - |
 | - | Pig Poop | - |
-
