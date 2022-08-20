@@ -12,14 +12,48 @@ You can communicate with Nomads using goat horns. Whenever you sound a horn, all
 
 # **Spelunker**
 
-| Sell #1 | Sell #2 | Buy |
-| --- | --- | --- |
-| 12 Iron Nuggets | - | 1 Emerald |
+| Sell #1 | Sell #2 | Buy | Uses |
+| --- | --- | --- | --- |
+| 12 Iron Nuggets | - | 1 Emerald | 6 |
+| 2 Emeralds | - | 1 Campfire | 3 |
+| 1 Emerald | - | 6 Bread | 3 |
+| 1 Emerald | - | 6 Ladders | 6 |
+| 12 Emeralds | - | 1 Nomad's Pickaxe (Fortune) | 1 |
+| 12 Emeralds | - | 1 Nomad's Pickaxe (Silk Touch) | 1 |
+| 18 Emeralds | 3 Diamonds | 1 Spelunking Kit | 4 |
+### Entity Tags:
+- tsurv.spelunker
+- tsurv.trader
+- global.ignore
+
 # **Strider Jockey**
 
-| Sell #1 | Sell #2 | Buy |
-| --- | --- | --- |
+| Sell #1 | Sell #2 | Buy | Uses |
+| --- | --- | --- | --- |
+| 20 Gold Nuggets | - | 1 Emerald | 5 |
+| 1 Lodestone | - | 24 Emeralds | 2 |
+| 2 Emeralds | - | 1 Warped Nylium | 4 |
+| 2 Emeralds | - | 1 Crimson Nylium | 4 |
+| 8 Emeralds | - | 1 Nomad's Brew | 3 |
+| 64 Emeralds | - | 1 Lodestone | 1 |
+| 18 Emeralds | 3 Diamonds | 1 Jockey Kit | 4 |
+### Entity Tags:
+- tsurv.jockey
+- tsurv.trader
+- global.ignore
+- mount (_strider only_)
 
 # **Voyager**
-| Sell #1 | Sell #2 | Buy |
-| --- | --- | --- |
+| Sell #1 | Sell #2 | Buy | Uses |
+| --- | --- | --- | --- |
+| 10 Chorus Flowers | - | 1 Emerald | 8 |
+| 2 Emeralds | - | 1 Campfire | 1 |
+| 1 Emerald | - | 6 Bread | 3 |
+| 24 Emeralds | - | 1 Ender Chest | 1 |
+| 48 Emeralds | - | 1 Shulker Box | 1 |
+| 12 Emeralds | - | 1 Nomad's Boots | 1 |
+| 18 Emeralds | 3 Diamonds | 1 Voyager Kit | 4 |
+### Entity Tags:
+- tsurv.voyager
+- tsurv.trader
+- global.ignore
