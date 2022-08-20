@@ -8,7 +8,7 @@ True Survival Mode can be experienced in many different ways. Other than the com
 | [Healing](https://github.com/Devons-Desk/true-survival-dev/wiki/Healing) | [Nomads](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) | Structure Loot |
 | [Hunger Taxes](https://github.com/Devons-Desk/true-survival-dev/wiki/Hunger-Taxes) | Reworked Bosses | Recipes |
 | [Cravings](https://github.com/Devons-Desk/true-survival-dev/wiki/Cravings) | Loot Bundles | Fishing Trophies |
-| [Lighting](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting) | Illager Converting | Creative Tools |
+| [Lighting](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting) | [Illager Converting](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting) | Creative Tools |
 | [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | Gilded Bartering | Useful Tags |
 | [Woodcutting](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) | Endchanting | - |
 | [Armor](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) | Fishtraps | - |
