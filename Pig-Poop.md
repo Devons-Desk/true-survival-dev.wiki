@@ -7,6 +7,7 @@ Whenever you feed a pig, with either carrots or potatoes, the pig will produce d
 | --- | --- |
 | 1-2 Dirt | 75% |
 | 1 Podzol | 25% |
+
 _This loot table rolls twice._
 
 (Ngl, this mechanic will probably be upgraded/replaced in the near-ish future.)
