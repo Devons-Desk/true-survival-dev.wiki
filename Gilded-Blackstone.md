@@ -21,3 +21,6 @@ Gilded Charms are a new currency used for an upgraded form of bartering. Initiat
 Gilded Charms' secondary function is enabling Piglins' ImmunityToZombification data tag. By right-clicking a charm onto a Piglin, the charm will be consumed and grant the Piglin immunity. Using the charm on any non-Piglin entity will fail and give the charm back to the player.
 
 _Gilded Charms apply to both Piglins and Piglin Brutes._ 
+
+# **Gold Yield**
+In addition to Gilded Charms, True Survival increases Gilded Blackstone's treasure status through its gold yield. When dropping nuggets, Gilded Blackstone now gives 16-32 drops. This is effected by Fortune and uses the normal Fortune enchantment multiplier.
