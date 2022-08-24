@@ -6,7 +6,7 @@ True Survival Mode can be experienced in many different ways. Other than the com
 | --- | --- | --- |
 | [Getting Started](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started) | [Custom Crafting](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) | Mob Loot |
 | [Healing](https://github.com/Devons-Desk/true-survival-dev/wiki/Healing) | [Nomads](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) | Structure Loot |
-| [Hunger Taxes](https://github.com/Devons-Desk/true-survival-dev/wiki/Hunger-Taxes) | Reworked Bosses | Recipes |
+| [Hunger Taxes](https://github.com/Devons-Desk/true-survival-dev/wiki/Hunger-Taxes) | [Reworked Bosses](https://github.com/Devons-Desk/true-survival-dev/wiki/Reworked-Bosses) | Recipes |
 | [Cravings](https://github.com/Devons-Desk/true-survival-dev/wiki/Cravings) | [Loot Bundles](https://github.com/Devons-Desk/true-survival-dev/wiki/Loot-Bundles) | [Fishing Trophies](https://github.com/Devons-Desk/true-survival-dev/wiki/Fishing-Trophies) |
 | [Lighting](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting) | [Illager Converting](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting) | Creative Tools |
 | [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | [Gilded Blackstone](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone) | JSON Tags |
