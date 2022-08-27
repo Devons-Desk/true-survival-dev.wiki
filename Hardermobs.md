@@ -12,6 +12,7 @@ Buffs for zombies aim to emphasize their slow, attrition style combat. All zombi
 
 _Zombie Bites are controlled by the Biters tag. Click [here] to learn more._
 ## **Skeletons**
+Skeletons are now much more versatile. Players will have to be on their guard and broaden their strategies when fighting them.
 
 | Ability | Description | Source |
 | --- | --- | --- |
@@ -20,7 +21,33 @@ _Zombie Bites are controlled by the Biters tag. Click [here] to learn more._
 
 _Viking detection searches for boots. All armored skeletons with Vanilla spawning behavior wear boots._
 ## **Creepers**
+The Creeper's changes are meant to instill a bit more fear, reminiscent of the days before sprinting was added. Stay vigiliant.
 
-### **Alpha Creepers**
+| Ability | Description | Source |
+| --- | --- | --- |
+| Alpha Creeper | Players within 5 blocks of a creeper will receive Slowness II. They can become immune to this effect by wearing full leather armor. Click [here] to learn more. | Creepers |
+
+## **Spiders**
+Spider Queens will now add a bit of growing ambience to your world, as well as some added difficulty when exploring dark places.
+
+| Ability | Description | Source |
+| --- | --- | --- |
+| Spider Queens | Spiders with the Strength effect will spawn Cave Spiders and place cobwebs. This works for both natural and player-made Spider Queens. | Spiders with Strength effect |
+
+_The cobwebs will only be placed if nothing takes up the current block space._
+## **Silverfish**
+Silverfish are now the star of the entire Stronghold. You'll have to be a bit more strategic when searching for the End Portal.
+
+| Ability | Description | Source |
+| --- | --- | --- |
+| Parasitic Silverfish | Hostile mobs inside a Stronghold will be infested with Silverfish. Player kills on those mobs will trigger two Silverfish to emerge from its body. You can prevent this emergence using indirect kills like lava. | Zombie, Zombie Villager, Drowned, Creeper, Skeleton, Witch, Enderman, Spider |
+
+## **Ghasts**
+These buffs aim to give a bit more terror to the watchful ghasts, adding value to new parts of True Survival gameplay but also Vanilla gameplay like Blast Resistance.
+
+| Ability | Description | Source |
+| --- | --- | --- |
+| Big Bomba | Ghast fireballs are amplified to Lvl 2 explosion power. | Ghasts |
+_Ghasts fall under the Spectral category and are weak to spectral arrows. Click [here] to learn more._
 
 # **Deepmobs**
