@@ -13,4 +13,4 @@ True Survival Mode can be experienced in many different ways. Other than the com
 | [Woodcutting](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) | Endchanting | - |
 | [Armor](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) | Fishtraps | - |
 | [End Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) | [Soul Wells](https://github.com/Devons-Desk/true-survival-dev/wiki/Soul-Wells) | - |
-| Hardermobs | [Pig Poop](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Poop) | - |
+| [Hardermobs](https://github.com/Devons-Desk/true-survival-dev/wiki/Hardermobs) | [Pig Poop](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Poop) | - |
