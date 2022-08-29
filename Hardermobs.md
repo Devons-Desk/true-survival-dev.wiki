@@ -48,6 +48,17 @@ These buffs aim to give a bit more terror to the watchful ghasts, adding value t
 | Ability | Description | Source |
 | --- | --- | --- |
 | Big Bomba | Ghast fireballs are amplified to Lvl 2 explosion power. | Ghasts |
+
 _Ghasts fall under the Spectral category and are weak to spectral arrows. Click [here] to learn more._
 
 # **Deepmobs**
+Mobs below y=0, also known as the deepslate layer, will receive new behavior.
+
+| Ability | Description | Source |
+| --- | --- | --- |
+| Terrors of the Deep | Mobs under the #tsurv.deepmobs tag will have their speed attribute boosted to 0.35 if stepping below y=0. | Zombie, Zombie Villager, Drowned, Spider, Cave Spider, Enderman, Witch |
+| Pilfering | Mobs under the #tsurv.deepmobs tag will pilfer torches from your inventory when they hit you while below y=0. | Zombie, Zombie Villager, Drowned, Spider, Cave Spider, Enderman, Witch |
+| Biter Reinforcement | Mobs with the #ts_biters tag will have their base reinforcement rate boosted to 0.08. | Zombie, Zombie Villager, Drowned |
+
+_Despite the speed increase, you can still outrun deepmobs by sprinting or sprint-jumping. Make sure to avoid Zombie Bites and keep your hunger up when exploring the deepslate layer._
+
