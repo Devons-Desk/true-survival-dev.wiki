@@ -10,7 +10,7 @@ True Survival Mode can be experienced in many different ways. Other than the com
 | [Cravings](https://github.com/Devons-Desk/true-survival-dev/wiki/Cravings) | [Loot Bundles](https://github.com/Devons-Desk/true-survival-dev/wiki/Loot-Bundles) | [Fishing Trophies](https://github.com/Devons-Desk/true-survival-dev/wiki/Fishing-Trophies) |
 | [Lighting](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting) | [Illager Converting](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting) | Creative Tools |
 | [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | [Gilded Blackstone](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone) | JSON Tags |
-| [Woodcutting](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) | Endchanting | - |
+| [Woodcutting](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) | [Endchanting](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) | - |
 | [Armor](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) | Fishtraps | - |
 | [End Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) | [Soul Wells](https://github.com/Devons-Desk/true-survival-dev/wiki/Soul-Wells) | - |
 | [Hardermobs](https://github.com/Devons-Desk/true-survival-dev/wiki/Hardermobs) | [Pig Poop](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Poop) | - |
