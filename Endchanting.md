@@ -4,4 +4,4 @@ Materials:
 - 3x Dragon Breath
 - 1x Enchanted Golden Apple
 
-Dragon Fruits are crafted inside the custom crafting table. Click [[here](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting)] to learn more.
+_Dragon Fruits are crafted inside the custom crafting table. Click [[here](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting)] to learn more._
