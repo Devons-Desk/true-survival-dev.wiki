@@ -18,42 +18,45 @@ You can communicate with Nomads using goat horns. Whenever you sound any horn, a
 | 2 Emeralds | - | 1 Campfire | 3 |
 | 1 Emerald | - | 6 Bread | 4 |
 | 1 Emerald | - | 6 Ladders | 6 |
-| 5 Emeralds | - | 1 Healing Salve Click [here] to learn more. | 2 |
+| 5 Emeralds | - | 1 Healing Salve / Click [here] to learn more. | 2 |
 | 12 Emeralds | 3 Iron Ingots | 1 Nomad's Pickaxe (Fortune or Silk Touch) | 1 |
 | 18 Emeralds | 3 Diamonds | 1 Spelunking Kit | 1 |
 ### Entity Tags:
 - tsurv.spelunker
 - tsurv.trader
 - global.ignore
+- smithed.entity
 
 # **Strider Jockey**
 
 | Sell #1 | Sell #2 | Buy | Uses |
 | --- | --- | --- | --- |
-| 20 Gold Nuggets | - | 1 Emerald | 10 |
-| 1 Lodestone | - | 24 Emeralds | 3 |
-| 2 Emeralds | - | 1 Warped Nylium | 4 |
-| 2 Emeralds | - | 1 Crimson Nylium | 3 |
-| 8 Emeralds | - | 1 Nomad's Brew | 2 |
-| 64 Emeralds | - | 1 Lodestone | 1 |
+| 40 Gold Nuggets | - | 1 Emerald | 10 |
+| 2 Emeralds | - | 1 Soul Campfire | 3 |
+| 1 Emeralds | - | 6 Bread | 4 |
+| 2 Emeralds | - | 1 Poppy | 3 |
+| 5 Emeralds | - | 1 Healing Salve / Click [here] to learn more. | 2 |
+| 10 Emeralds | 3 Crimson Fungus | 1 Nomad's Brew / Click [here] to learn more. | 1 |
 | 18 Emeralds | 3 Diamonds | 1 Jockey Kit | 1 |
 ### Entity Tags:
 - tsurv.jockey
 - tsurv.trader
 - global.ignore
+- smithed.entity
 - mount (_strider only_)
 
 # **Voyager**
 | Sell #1 | Sell #2 | Buy | Uses |
 | --- | --- | --- | --- |
-| 10 Chorus Flowers | - | 1 Emerald | 8 |
-| 2 Emeralds | - | 1 Campfire | 1 |
-| 1 Emerald | - | 6 Bread | 3 |
+| 10 Chorus Flowers | - | 1 Emerald | 6 |
+| 2 Emeralds | - | 1 Campfire | 3 |
+| 1 Emerald | - | 6 Bread | 4 |
 | 24 Emeralds | - | 1 Ender Chest | 1 |
-| 48 Emeralds | - | 1 Shulker Box | 1 |
-| 12 Emeralds | - | 1 Nomad's Boots | 1 |
-| 18 Emeralds | 3 Diamonds | 1 Voyager Kit | 4 |
+| 5 Emeralds | - | 1 Healing Salve / Click [here] to learn more. | 2 |
+| 12 Emeralds | 4 Iron Ingots | 1 Nomad's Boots / Click [here] to learn more. | 1 |
+| 18 Emeralds | 3 Diamonds | 1 Voyager Kit | 1 |
 ### Entity Tags:
 - tsurv.voyager
 - tsurv.trader
 - global.ignore
+- smithed.entity
