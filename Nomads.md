@@ -43,7 +43,7 @@ You can communicate with Nomads using goat horns. Whenever you sound any horn, a
 - tsurv.trader
 - global.ignore
 - smithed.entity
-- mount (_strider only_)
+- tsurv.jockey.mount (_strider only_)
 
 # **Voyager**
 | Sell #1 | Sell #2 | Buy | Uses |
