@@ -18,7 +18,7 @@ You can communicate with Nomads using goat horns. Whenever you sound any horn, a
 | 2 Emeralds | - | 1 Campfire | 3 |
 | 1 Emerald | - | 6 Bread | 4 |
 | 1 Emerald | - | 6 Ladders | 6 |
-| 5 Emeralds | - | 1 Healing Salve | 2 |
+| 5 Emeralds | - | 1 Healing Salve Click [here] to learn more. | 2 |
 | 12 Emeralds | 3 Iron Ingots | 1 Nomad's Pickaxe (Fortune or Silk Touch) | 1 |
 | 18 Emeralds | 3 Diamonds | 1 Spelunking Kit | 1 |
 ### Entity Tags:
