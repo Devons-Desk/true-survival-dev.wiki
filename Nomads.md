@@ -16,11 +16,11 @@ You can communicate with Nomads using goat horns. Whenever you sound any horn, a
 | --- | --- | --- | --- |
 | 12 Iron Nuggets | - | 1 Emerald | 6 |
 | 2 Emeralds | - | 1 Campfire | 3 |
-| 1 Emerald | - | 6 Bread | 3 |
+| 1 Emerald | - | 6 Bread | 4 |
 | 1 Emerald | - | 6 Ladders | 6 |
-| 12 Emeralds | - | 1 Nomad's Pickaxe (Fortune) | 1 |
-| 12 Emeralds | - | 1 Nomad's Pickaxe (Silk Touch) | 1 |
-| 18 Emeralds | 3 Diamonds | 1 Spelunking Kit | 4 |
+| 5 Emeralds | - | 1 Healing Salve | 2 |
+| 12 Emeralds | 3 Iron Ingots | 1 Nomad's Pickaxe (Fortune or Silk Touch) | 1 |
+| 18 Emeralds | 3 Diamonds | 1 Spelunking Kit | 1 |
 ### Entity Tags:
 - tsurv.spelunker
 - tsurv.trader
@@ -30,13 +30,13 @@ You can communicate with Nomads using goat horns. Whenever you sound any horn, a
 
 | Sell #1 | Sell #2 | Buy | Uses |
 | --- | --- | --- | --- |
-| 20 Gold Nuggets | - | 1 Emerald | 5 |
-| 1 Lodestone | - | 24 Emeralds | 2 |
+| 20 Gold Nuggets | - | 1 Emerald | 10 |
+| 1 Lodestone | - | 24 Emeralds | 3 |
 | 2 Emeralds | - | 1 Warped Nylium | 4 |
-| 2 Emeralds | - | 1 Crimson Nylium | 4 |
-| 8 Emeralds | - | 1 Nomad's Brew | 3 |
+| 2 Emeralds | - | 1 Crimson Nylium | 3 |
+| 8 Emeralds | - | 1 Nomad's Brew | 2 |
 | 64 Emeralds | - | 1 Lodestone | 1 |
-| 18 Emeralds | 3 Diamonds | 1 Jockey Kit | 4 |
+| 18 Emeralds | 3 Diamonds | 1 Jockey Kit | 1 |
 ### Entity Tags:
 - tsurv.jockey
 - tsurv.trader
