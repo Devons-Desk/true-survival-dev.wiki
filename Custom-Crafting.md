@@ -4,7 +4,7 @@ True Survival utilizes a custom crafting table, allowing players to create many 
 ### **Materials**:
  - Crafting Table
  - Item Frame or Glowing Item Frame
- - The Dev Diary - _Click [here] to learn more._
+ - The Dev Diary - _Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started) to learn more._
 ### **Instructions**
  1. Place crafting table block.
  2. Place any item frame on top face of crafting table.
