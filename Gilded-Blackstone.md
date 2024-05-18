@@ -14,8 +14,7 @@ Gilded Charms are a new currency used for an upgraded form of bartering. Initiat
 | 3-6 Cooked Porkchops | 15% |
 | 6-10 Leather | 20% |
 | 1-2 Ancient Debris | 5% |
-| 1 Healing Salve | 15% |
-| 1 Enchanted Diamond Shovel | 5% |
+| 1 Healing Salve | 20% |
 
 ### **Zombification Immunity**
 Gilded Charms' secondary function is enabling Piglins' ImmunityToZombification data tag. By right-clicking a charm onto a Piglin, the charm will be consumed and grant the Piglin immunity. Using the charm on any non-Piglin entity will fail and give the charm back to the player.
