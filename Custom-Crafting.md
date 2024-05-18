@@ -12,5 +12,5 @@ True Survival utilizes a custom crafting table, allowing players to create many 
  4. Complete. The Dev Diary will be returned upon assembly. Right click the display to open the custom GUI.
  5. To disassemble, break the crafting table.
 
-_True Survival has many custom items. Click [here] to learn more._
+_True Survival has many custom items. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items) to learn more._
 
