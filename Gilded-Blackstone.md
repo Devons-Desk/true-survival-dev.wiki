@@ -11,7 +11,7 @@ Gilded Charms are a new currency used for an upgraded form of bartering. Initiat
 | 4-8 Ender Pearls | 20% |
 | 1 Diamond Boots w/ Soul Speed | 5% |
 | 3-6 Emeralds | 15% |
-| 3-6 Cooked Porkchops | 15% |
+| 2-3 Hearty Pork | 15% |
 | 6-10 Leather | 20% |
 | 1-2 Ancient Debris | 5% |
 | 1 Healing Salve | 20% |
