@@ -2,7 +2,7 @@ True Survival adds a new structure: the Soul Well!
 
 ### **Spawning**
 - Soul Wells spawn exclusively in the Nether's soulsand valley biomes.
-- Soul Wells don't use the experimental worldgen datapack functionality, replacing 'fossil_12.nbt'.
+- Soul Wells don't use the experimental worldgen datapack functionality, instead replacing 'fossil_12.nbt'.
 
 ## **Usage:**
 ### **Skull Sprite Summoning**
