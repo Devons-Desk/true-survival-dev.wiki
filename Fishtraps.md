@@ -27,7 +27,7 @@ There are two kinds of nets: Tattered and Fishing. Both of which have a few diff
 ### **Tattered Nets**
 | Source | Count | Droprate |
 | --- | --- | --- |
-| Shearing polar bear | 20% 1 count | x |
+| Left+Click Shearing polar bear | 20% 1 count | x |
 | Ancient City Ice Box | 0-1 count | x |
 
 ### **Fishing Nets**
