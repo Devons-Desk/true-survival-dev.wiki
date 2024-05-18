@@ -2,7 +2,7 @@ Iron economy has received new sources, uses, and more in True Survival.
 
 ## **New Uses**
 
-Iron has been more integrated with True Survival's mainline progression. This includes recipes, trades, and more. Click [here] to read about the Spelunker nomad, one of True Survival's unique wandering traders. Click [here] to learn about the new uses for chainmail and other armor.
+Iron has been more integrated with True Survival's mainline progression. This includes recipes, trades, and more. Click [here] to read about the Spelunker nomad, one of True Survival's unique wandering traders. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) to learn about the new uses for chainmail and other armor.
 
 | Change | Recipe |
 | --- | --- |
