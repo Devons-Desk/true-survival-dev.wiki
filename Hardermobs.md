@@ -42,6 +42,7 @@ Silverfish are now the star of the entire Stronghold. You'll have to be a bit mo
 | Ability | Description | Source |
 | --- | --- | --- |
 | Parasitic Silverfish | Hostile mobs inside a Stronghold will be infested with Silverfish. Player kills on those mobs will trigger two Silverfish to emerge from its body. You can prevent this emergence using indirect kills like lava. | Zombie, Zombie Villager, Drowned, Creeper, Skeleton, Witch, Enderman, Spider |
+| Ancient Trap | Opening an ancient city chest for the first time has a 25% chance to break the chest and spawn a silverfish. This can be reduced to 10% by holding a Silk Touch enchanted tool. (Does not affect ice box chests.) | Ancient City Chests |
 
 ## **Ghasts**
 These buffs aim to give a bit more terror to the watchful ghasts, adding value to new parts of True Survival gameplay but also Vanilla gameplay like Blast Resistance.
