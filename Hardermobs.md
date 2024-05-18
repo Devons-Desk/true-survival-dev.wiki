@@ -9,7 +9,7 @@ Buffs for zombies aim to emphasize their slow, attrition style combat. All zombi
 | --- | --- | --- |
 | Zombie Bites | Hits from most zombies tax hunger. Click [here] to learn more. You can prevent this hunger effect by wearing a full set of chainmail armor. Click [here] to learn more. | Zombies, Zombie Villagers |
 | Zombie Barf | Hits from Husks tax hunger in addition to applying Nausea effect. This cannot be prevented by chainmail. | Husks |
-| Drowning | Hits from Drowned tax hunger in addition to dragging the player deeper into the water. This can be blocked with a shield. | Drowned |
+| Drowning | Hits from Drowned tax hunger in addition to dragging the player deeper into the water. This can be blocked with a shield or by wearing a turtle helmet. | Drowned |
 
 _Zombie Bites are controlled by the Biters tag. Click [here] to learn more._
 ## **Skeletons**
