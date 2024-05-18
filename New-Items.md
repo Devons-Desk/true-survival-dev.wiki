@@ -1,6 +1,14 @@
 
 # NEW ITEMS
 True Survival comes with several new items, all with unique purposes.
+### Glossary:
+- [Consumables]()
+- [Equipment]()
+- [Materials]()
+- [Nomad Kits]()
+- [Shipments]()
+- [Trophies]()
+
 ## Consumables
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
