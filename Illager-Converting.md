@@ -33,6 +33,6 @@ _Artisans use the Cartography Table job block._
 | 2 Artisan Scrap | 1 Silverfish Egg | 8 Infested Blocks (Random) | 12 |
 | 2 Artisan Scrap | 1 Silverfish Egg | 8 Infested Blocks (Random) | 12 |
 | 8 Emeralds | - | 1 Bundle | 4 |
-| 12 Emeralds | 3 Diamonds | 1 Silk Touch Enchanted Book | 3 |
+| 12 Emeralds | 3 Artisan Scrap | 1 Silk Touch Enchanted Book | 3 |
 
 _Evokers converted into Artisans will still drop their Totem of Undying upon conversion._
