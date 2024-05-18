@@ -9,3 +9,19 @@ True Survival comes with several new items, all with unique purposes.
 | Gilded Charm | Right-click on piglin to grant them immunity to zombification. Can also be used for [Gilded Bartering](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone#gilded-bartering). | [CUSTOM](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) - 8x Gilded Blackstone, 1x Diamond | N/A |
 | Healing Salve | Can always be consumed. Consume to heal 2 Hearts (4 HP). Also cures poison, wither, and blindness. | [CUSTOM](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) - 2x Kelp, 1x Honey Bottle | Nomad trades, Gilded Bartering, Desert Pyramids, Stronghold, Jungle Temple |
 | Hearty Pork | Can always be consumed. Consume to gain 5 minutes of Health Boost I. Gives +10 hunger and 12.8 saturation. If at 20+ health upon consumption, heals player by 2 Hearts (4 HP). | N/A | [Modified pigs](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Poop) |
+
+## Equipment
+| Item | Usage | Recipe | Other Sources |
+| --- | --- | --- | --- |
+## Materials
+| Item | Usage | Recipe | Other Sources |
+| --- | --- | --- | --- |
+## Nomad Kits
+| Item | Usage | Recipe | Other Sources |
+| --- | --- | --- | --- |
+## Shipments
+| Item | Usage | Recipe | Other Sources |
+| --- | --- | --- | --- |
+## Trophies
+| Item | Usage | Recipe | Other Sources |
+| --- | --- | --- | --- |
