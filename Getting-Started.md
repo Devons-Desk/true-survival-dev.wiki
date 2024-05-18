@@ -1,4 +1,4 @@
-**Getting Started**
+**Getting Started**:
 Upon starting a new world with the True Survival Mode datapack, you’ll notice a few primary differences. Here’s what they mean. 
 
 **Starter Kit**: Any time a player joins a world for the first time with True Survival Mode installed, they’ll be given a basic starter kit.
