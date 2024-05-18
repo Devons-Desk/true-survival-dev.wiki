@@ -12,7 +12,7 @@ You can convert certain Illagers into Villagers with unique professions. These n
 _The order of applying the weakness effect and the nametag is unimportant. The Illager will convert regardless._
 
 # **Lumberjack - Vindicator**
-
+_Lumberjacks use the Grindstone job block._
 | Sell #1 | Sell #2 | Buy | Uses |
 | --- | --- | --- | --- |
 | 1 Emerald | 1 Oak Sapling | 4 Oak Logs | 6 |
@@ -29,7 +29,7 @@ _The order of applying the weakness effect and the nametag is unimportant. The I
 | 1 Bundle (4 Jungle Saplings + 60 Emeralds) | 1 Diamond Axe | 1 Jungle Shipment | 1 |
 
 # **Artisan - Evoker**
-
+_Artisans use the Cartography Table job block._
 | Sell #1 | Sell #2 | Buy | Uses |
 | --- | --- | --- | --- |
 | 6 Emeralds | 1 Artisan Scrap | 3 Invisible Item Frames| 8 |
