@@ -26,7 +26,7 @@ The Creeper's changes are meant to instill a bit more fear, reminiscent of the d
 
 | Ability | Description | Source |
 | --- | --- | --- |
-| Alpha Creeper | Players within 5 blocks of a creeper will receive Slowness II. They can become immune to this effect by wearing full leather armor. Click [here] to learn more. | Creepers |
+| Alpha Creeper | Players within 5 blocks of a creeper will receive Slowness II. They can become immune to this effect by wearing full leather armor. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) to learn more. | Creepers |
 
 ## **Spiders**
 Spider Queens will now add a bit of growing ambience to your world, as well as some added difficulty when exploring dark places.
