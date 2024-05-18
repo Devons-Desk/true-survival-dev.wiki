@@ -25,11 +25,11 @@ Traps made from Fishing Nets will always accumulate more loot and more valuable 
 There are two kinds of nets: Tattered and Fishing. Both of which have a few different methods of acquiring.
 
 ### **Tattered Nets**
-| Source | Droprate |
-| Shearing polar bear | 20% 1 count |
-| Ancient City Ice Box | 1-3 chances, 0-1 count |
+| Source | Count | Droprate |
+| Shearing polar bear | 20% 1 count | x |
+| Ancient City Ice Box | 0-1 count | x |
 
 ### **Fishing Nets**
-| Source | Droprate |
-| Shearing polar bear | 10% 1 count |
-| Fisherman Gift | 20% 1 count |
+| Source | Count | Droprate |
+| Shearing polar bear | 1 | x |
+| Fisherman Gift | 1 | x |
