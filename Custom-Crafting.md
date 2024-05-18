@@ -14,3 +14,12 @@ True Survival utilizes a custom crafting table, allowing players to create many 
 
 _True Survival has many custom items. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items) to learn more._
 
+## **Crafter Recipes**
+| Ingredient #1 | Ingredient #2 | Recipe Result |
+| --- | --- | --- |
+| 2 Kelp | 1 Honey Bottle | 1 [Healing Salve]() |
+| 1 Goat Horn | 1 Artisan Scrap | 1 [War Horn]() |
+| 1 Tattered Net | 1 Artisan Scrap | 1 [Fishing Net]() |
+| 1 Heart of the Sea | 3 Sea Fragments | 1 [Trident]() |
+| 8 Gilded Blackstone | 1 Diamond | 1 [Gilded Charm]() |
+| 4 Dragon's Breath | 1 Enchanted Golden Apple | 1 [Dragon Fruit]() |
