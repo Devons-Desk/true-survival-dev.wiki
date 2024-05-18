@@ -12,4 +12,4 @@ Upon starting a new world with the True Survival Mode datapack, you’ll notice 
 
 **Starting Effects**: Any time a player joins a world for the first time with True Survival Mode installed, they’ll be granted the REM Sleep effects (the same effects given after sleeping). The player receives an X minute absorption lvl 1 as well as a hunger effect setting their starting hunger to 10 points out of 20. This is to urge food collection from an earlier point of the game.
 
-**New Healing System**: True Survival Mode disables vanilla Minecraft naturalRegeneration. However, instead of just a simple UHC, True Survival reworks healing from the ground up (in addition to some other foundational survival mechanics). There are new healing sources as well as new dangers. [Visit [here]]
+**New Healing System**: True Survival Mode disables vanilla Minecraft naturalRegeneration. However, instead of just a simple UHC, True Survival reworks healing from the ground up (in addition to some other foundational survival mechanics). There are new healing sources as well as new dangers. Click [here] to learn more.
