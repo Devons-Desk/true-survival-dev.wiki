@@ -27,16 +27,12 @@ _Lumberjacks use the Grindstone job block._
 _Artisans use the Cartography Table job block._
 | Sell #1 | Sell #2 | Buy | Uses |
 | --- | --- | --- | --- |
-| 6 Emeralds | 1 Artisan Scrap | 3 Invisible Item Frames| 8 |
-| 6 Emeralds | 1 Artisan Scrap | 3 Invisible Glow Item Frames | 8 |
-| 10 Emeralds | 4 Artisan Scrap | 2 ARMor Stands | 8 |
-| 10 Emeralds | 4 Artisan Scrap | 2 Small ARMor Stands | 8 |
-| 1 Emerald | 1 Silverfish Egg | 1 Infested Stone | 12 |
-| 1 Emerald | 1 Silverfish Egg | 1 Infested Cobblestone | 12 |
-| 1 Emerald | 1 Silverfish Egg | 1 Infested Stone Bricks | 12 |
-| 1 Emerald | 1 Silverfish Egg | 1 Infested Mossy Stone Bricks | 12 |
-| 1 Emerald | 1 Silverfish Egg | 1 Infested Cracked Stone Bricks | 12 |
-| 1 Emerald | 1 Silverfish Egg | 1 Infested Chiseled Stone Bricks| 12 |
-| 1 Emerald | 1 Silverfish Egg | 1 Infested Deepslate | 12 |
+| "13" Music Disc | - | 3 Artisan Scrap | 6 |
+| "Cat" Music Disc | - | 3 Artisan Scrap | 6 |
+| 1 Emerald | - | 1 Decorated Pot | 12 |
+| 2 Artisan Scrap | 1 Silverfish Egg | 8 Infested Blocks (Random) | 12 |
+| 2 Artisan Scrap | 1 Silverfish Egg | 8 Infested Blocks (Random) | 12 |
+| 8 Emeralds | - | 1 Bundle | 4 |
+| 12 Emeralds | - | 1 Silk Touch Enchanted Book | 3 |
 
 _Evokers converted into Artisans will still drop their Totem of Undying upon conversion._
