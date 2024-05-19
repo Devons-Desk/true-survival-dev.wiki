@@ -1,7 +1,7 @@
 
 # NEW ITEMS
 True Survival comes with several new items, all with unique purposes.
-### Glossary:
+### Contents:
 - [Consumables](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#consumables)
 - [Equipment](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#equipment)
 - [Materials](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#materials)
@@ -21,15 +21,72 @@ True Survival comes with several new items, all with unique purposes.
 ## Equipment
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
 ## Materials
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
 ## Nomad Kits
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
 ## Shipments
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
 ## Trophies
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
+| X | X | X | X |
