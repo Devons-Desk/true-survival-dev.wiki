@@ -21,41 +21,23 @@ True Survival comes with several new items, all with unique purposes.
 ## Equipment
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
+| Artisan's Boots | X | X | X |
+| Artisan's Pickaxe | X | X | X |
+| Dragonscale Armor | X | X | X |
+| Fishing Net | X | X | X |
+| Spawner Bundles | X | X | X |
+| Spawner Shields | X | X | X |
+| Viking Axe | X | X | X |
+| War Horn | X | X | X |
+
 ## Materials
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
+| Artisan Scrap | X | X | X |
+| Heartbeet | X | X | X |
+| Sea Fragment | X | X | X |
+| Silverfish Egg | X | X | X |
+| Tattered Net | X | X | X |
 ## Nomad Kits
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
