@@ -41,7 +41,7 @@ True Survival comes with several new items, all with unique purposes.
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
 | Nomad Kit | Each unique [nomad](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) sells a Nomad Kit at a high price. It'll contain useful gear for exploration but also a random map to a structure of the corresponding dimension. Break one open to receive its contents. | - | [Nomads](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) |
-| Wood Shipment | Sold by [Lumberjacks](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#lumberjack---vindicator), wood shipments contain several stacks of logs and sticks. The type available will depend on the biome the Lumberjack is converted in. Break one open to receive its contents. | - | [Lumberjack](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#lumberjack---vindicator) |
+| Wood Shipment | Sold by [Lumberjacks](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#lumberjack---vindicator), wood shipments contain several stacks of logs and sticks. The wood type available will depend on the biome the Lumberjack is converted in. Break one open to receive its contents. | - | [Lumberjack](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#lumberjack---vindicator) |
 ## Trophies
 Fishing trophies are an optional aesthetic collectible that can be enabled in the [guidebook](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started). People credited in the lore were patron supporters during mainline development and/or supportive friends.
 | Item | Rarity | Lore | Requirement |
