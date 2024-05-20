@@ -12,9 +12,9 @@ True Survival comes with several new items, all with unique purposes.
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
 | Artisan's Brew | Can always be consumed. Consume to gain 4 minutes of Haste I and Fire Resistance. Gives +8 hunger and +13.2 saturation. | - | Strider Jockey |
-| Dragon Fruit | Can always be consumed. Consume to gain additional 1 Heart (2 HP). This effect stacks to 3 extra hearts. Consuming will also grant the same effects as an Enchanted Golden Apple. | [CUSTOM](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) - 4x Dragon's Breath, 1x Enchanted Golden Apple | - |
-| Gilded Charm | Right-click on piglin to grant them immunity to zombification. Can also be used for [Gilded Bartering](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone#gilded-bartering). | [CUSTOM](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) - 8x Gilded Blackstone, 1x Diamond | - |
-| Healing Salve | Can always be consumed. Consume to heal 2 Hearts (4 HP). Also cures poison, wither, and blindness. | [CUSTOM](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) - 2x Kelp, 1x Honey Bottle | Nomad trades, Gilded Bartering, Desert Pyramids, Stronghold, Jungle Temple |
+| Dragon Fruit | Can always be consumed. Consume to gain additional 1 Heart (2 HP). This effect stacks to 3 extra hearts. Consuming will also grant the same effects as an Enchanted Golden Apple. | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 4x Dragon's Breath, 1x Enchanted Golden Apple | - |
+| Gilded Charm | Right-click on piglin to grant them immunity to zombification. Can also be used for [Gilded Bartering](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone#gilded-bartering). | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 8x Gilded Blackstone, 1x Diamond | - |
+| Healing Salve | Can always be consumed. Consume to heal 2 Hearts (4 HP). Also cures poison, wither, and blindness. | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 2x Kelp, 1x Honey Bottle | Nomad trades, Gilded Bartering, Desert Pyramids, Stronghold, Jungle Temple |
 | Hearty Pork | Can always be consumed. Consume to gain 5 minutes of Health Boost I. Gives +10 hunger and 12.8 saturation. If at 20+ health upon consumption, heals player by 2 Hearts (4 HP). | - | [Modified pigs](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Poop) |
 
 ## Equipment
@@ -23,11 +23,11 @@ True Survival comes with several new items, all with unique purposes.
 | Artisan's Boots | These boots come with +3 Safe Fall Distance and a Copper Wayfinder armor trim. | - | [Voyager]() |
 | Artisan's Pickaxe | Each spelunker has a 50/50 chance to sell an Artisan's Pickaxe that either has the Silk Touch or Fortune enchantment. The pickaxe has the same mining level as iron, but also 500 max durability. | - | [Spelunker]() |
 | Dragonscale Armor | This armorset is a variant on leather armor and has all of leather armor's set [benefits](). All Dragonscale pieces are unbreakable and have knockback resistance (but the same armor value as leather.) Dragonscale armor also have armor trims by default. | - | End City loot |
-| Fishing Net | Used to make [Fishtraps](https://github.com/Devons-Desk/true-survival-dev/wiki/Fishtraps). | [CUSTOM]() | Polar Bear Shearing, Fisherman's Gift |
+| Fishing Net | Used to make [Fishtraps](https://github.com/Devons-Desk/true-survival-dev/wiki/Fishtraps). | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) | Polar Bear Shearing, Fisherman's Gift |
 | Spawner Bundles | They have unique textures that vary depending on where you broke the spawner,  | - | Breaking spawners |
 | Spawner Shields | They have unique, uncraftable banner patterns that vary depending on where you broke the spawner, and higher durability than normal shields. | - | Breaking spawners |
 | Viking Axe | Viking Axes are unique variants of the Iron Axe and come with a 50% chance to be enchanted random levels of Sharpness or Looting. | - | [Undead Vikings](https://github.com/Devons-Desk/true-survival-dev/wiki/Hardermobs#skeletons) |
-| War Horn | X | [CUSTOM](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) - 1x Goat Horn, 1x Artisan Scrap | Pillager Outposts, Woodland Mansion |
+| War Horn | X | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 1x Goat Horn, 1x Artisan Scrap | Pillager Outposts, Woodland Mansion |
 
 ## Materials
 | Item | Usage | Recipe | Other Sources |
@@ -36,7 +36,7 @@ True Survival comes with several new items, all with unique purposes.
 | Heartbeet | X | - | Beetroot farming |
 | Sea Fragment | X | - | Elder Guardians |
 | Silverfish Egg | X | - | Silverfish, Killing Parasite-Infected with wolves, Strongholds  |
-| Tattered Net | Repaired in the [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) to make a [Fishing Net](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#equipment). | - | Ancient City Icebox, Polar Bear Shearing |
+| Tattered Net | Repaired in the [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) to make a [Fishing Net](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#equipment). | - | Ancient City Icebox, Polar Bear Shearing |
 ## Other
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
