@@ -35,7 +35,7 @@ True Survival comes with several new items, all with unique purposes.
 | Artisan Scrap | A rare material used for several unique crafting recipes and trades. | - | [Nomad Kits](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#other), [Artisans](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#artisan---evoker), Ancient City, Pillager Outpost, Woodland Mansion, Pillagers in Mansions, Evokers in Mansions, Illusioners |
 | Heartbeet | A rare beetroot variant used to fatten pigs. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Fattening) to learn more. | - | Beetroot farming |
 | Sea Fragment | Each Elder Guardian will drop a single Sea Fragment. Combining 3 fragments with a Heart of the Sea will allow you to craft a Trident at an [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) | - | Elder Guardians |
-| Silverfish Egg | X | - | Silverfish, Killing Parasite-Infected with wolves, Strongholds  |
+| Silverfish Egg | A rare material containing a young silverfish. Can be traded to [Artisans](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#artisan---evoker) for infested blocks. | - | Silverfish, Killing Parasite-Infected with wolves, Strongholds  |
 | Tattered Net | Repaired in the [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) to make a [Fishing Net](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#equipment). | - | Ancient City Icebox, Polar Bear Shearing |
 ## Other
 | Item | Usage | Recipe | Other Sources |
