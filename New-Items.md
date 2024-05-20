@@ -23,24 +23,24 @@ True Survival comes with several new items, all with unique purposes.
 | Artisan's Boots | These boots come with +3 Safe Fall Distance and a Copper Wayfinder armor trim. | - | [Voyager]() |
 | Artisan's Pickaxe | Each spelunker has a 50/50 chance to sell an Artisan's Pickaxe that either has the Silk Touch or Fortune enchantment. The pickaxe has the same mining level as iron, but also 500 max durability. | - | [Spelunker]() |
 | Dragonscale Armor | This armorset is a variant on leather armor and has all of leather armor's set [benefits](). All Dragonscale pieces are unbreakable and have knockback resistance (but the same armor value as leather.) Dragonscale armor also have armor trims by default. | - | End City loot |
-| Fishing Net | Used to make [Fishtraps](https://github.com/Devons-Desk/true-survival-dev/wiki/Fishtraps). | [CUSTOM]() | Fisherman Gift |
+| Fishing Net | Used to make [Fishtraps](https://github.com/Devons-Desk/true-survival-dev/wiki/Fishtraps). | [CUSTOM]() | Polar Bear Shearing, Fisherman's Gift |
 | Spawner Bundles | They have unique textures that vary depending on where you broke the spawner,  | - | Breaking spawners |
 | Spawner Shields | They have unique, uncraftable banner patterns that vary depending on where you broke the spawner, and higher durability than normal shields. | - | Breaking spawners |
 | Viking Axe | Viking Axes are unique variants of the Iron Axe and come with a 50% chance to be enchanted random levels of Sharpness or Looting. | - | [Undead Vikings](https://github.com/Devons-Desk/true-survival-dev/wiki/Hardermobs#skeletons) |
-| War Horn | X | 1x Goat Horn, 1x Artisan Scrap | Pillager Outposts, Woodland Mansion |
+| War Horn | X | [CUSTOM](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) - 1x Goat Horn, 1x Artisan Scrap | Pillager Outposts, Woodland Mansion |
 
 ## Materials
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
-| Artisan Scrap | X | X | X |
-| Heartbeet | X | X | X |
-| Sea Fragment | X | X | X |
-| Silverfish Egg | X | X | X |
-| Tattered Net | X | X | X |
+| Artisan Scrap | X | - | [Nomad Kits]() |
+| Heartbeet | X | - | Beetroot farming |
+| Sea Fragment | X | - | Elder Guardians |
+| Silverfish Egg | X | - | Silverfish, Killing Parasite-Infected with wolves, Strongholds  |
+| Tattered Net | Repaired in the [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) to make a [Fishing Net](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#equipment). | - | Ancient City Icebox, Polar Bear Shearing |
 ## Other
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
-| Nomad Kit | Each unique [nomad](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) sells a Nomad Kit at a high price. It'll contain useful gear for exploration but also a random map to a structure of the corresponding dimension. Break one open to receive its contents. | - | [Nomads](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) |
+| Nomad Kit | Each unique [nomad](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) sells a Nomad Kit at a high price. It'll contain useful gear for exploration and Artisan Scrap, but also a random map to a structure of the corresponding dimension. Break one open to receive its contents. | - | [Nomads](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) |
 | Wood Shipment | Sold by [Lumberjacks](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#lumberjack---vindicator), wood shipments contain several stacks of logs and sticks. The wood type available will depend on the biome the Lumberjack is converted in. Break one open to receive its contents. | - | [Lumberjack](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#lumberjack---vindicator) |
 ## Trophies
 Fishing trophies are an optional aesthetic collectible that can be enabled in the [guidebook](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started). People credited in the lore were patron supporters during mainline development and/or supportive friends.
