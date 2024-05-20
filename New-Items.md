@@ -32,7 +32,7 @@ True Survival comes with several new items, all with unique purposes.
 ## Materials
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
-| Artisan Scrap | X | - | [Nomad Kits]() |
+| Artisan Scrap | X | - | [Nomad Kits](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#other) |
 | Heartbeet | X | - | Beetroot farming |
 | Sea Fragment | X | - | Elder Guardians |
 | Silverfish Egg | X | - | Silverfish, Killing Parasite-Infected with wolves, Strongholds  |
