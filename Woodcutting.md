@@ -6,4 +6,4 @@ When using the fortune enchantment on an axe, it'll automatically split logs int
 
 ## **Nether Stems**
 Nether stems now yield 6 planks instead of 4. This can provide a nice boost to your wood income upon reaching the nether tier of progression and also adds avenues for more lucrative wood automation. 
-- _Nether wood is now integrated with End Progression! Click [here] to learn more._
+- _Nether wood is now integrated with End Progression! Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) to learn more._
