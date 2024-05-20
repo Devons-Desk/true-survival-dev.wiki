@@ -3,8 +3,8 @@ Upon starting a new world with the True Survival Mode datapack, you’ll notice 
 
 **Starter Kit**: Any time a player joins a world for the first time with True Survival Mode installed, they’ll be given a basic starter kit.
 - **Old Bundle**: The bundle will help with Minecraft’s early inventory organization. It also contains a single emerald which will be used in True Survival Mode’s altered End Progression and Custom Crafting.
-- **Guidebook**: This in-game Guidebook contains abbreviated information surrounding True Survival gameplay as well as a config page.
-  - **Config**: You can enable/disable certain features of True Survival Mode on the Config pages of the Guidebook. These can only be activated if cheats are enabled and/or you are a server operator. 
+- **The Dev Diary**: This in-game book contains abbreviated information surrounding True Survival gameplay as well as a config page.
+  - **Config**: You can enable/disable certain features of True Survival Mode on the Config pages of the The Dev Diary. These can only be activated if cheats are enabled and/or you are a server operator. 
     - NaturalRegeneration (Default = Disabled): The NaturalRegeneration gamerule is replaced by a new [Healing & Hunger] system. The setting exists for players wishing to opt out of this new system.
     - Fishing Trophies (Default = Disabled): Fishing Trophies add a purely aesthetic collectible system to Minecraft’s fishing that doesn’t alter vanilla loot tables. This system is compatible with any fishing-altering datapack or mod. The setting exists due to Fishing Trophies requiring the optional Resource Pack.
     - Iron Golem Nerf (Default = Enabled): Iron golem farms have received a nerf in True Survival, making them only drop their iron if they are killed by a player. You can revert this to vanilla behavior by disabling this feature. 
