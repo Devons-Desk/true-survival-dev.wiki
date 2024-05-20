@@ -1,6 +1,6 @@
-True Survival utilizes a custom crafting table, allowing players to create many of its NBT items while also using NBT items as ingredients. It'll output sounds depending on the item being crafted.
+True Survival utilizes a custom crafting table called the Artisan's Workbench, allowing players to create many of its NBT items while also using NBT items as ingredients. It'll output sounds depending on the item being crafted.
 
-## **Creating The Crafter**
+## **Creating The Artisan's Workbench**
 ### **Materials**:
  - Crafting Table
  - Item Frame or Glowing Item Frame
@@ -14,7 +14,7 @@ True Survival utilizes a custom crafting table, allowing players to create many 
 
 _True Survival has many custom items. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items) to learn more._
 
-## **Crafter Recipes**
+## **Artisan's Workbench Recipes**
 | Ingredient #1 | Ingredient #2 | Recipe Result |
 | --- | --- | --- |
 | 2 Kelp | 1 Honey Bottle | 1 [Healing Salve]() |
