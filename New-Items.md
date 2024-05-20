@@ -38,37 +38,26 @@ True Survival comes with several new items, all with unique purposes.
 | Sea Fragment | X | X | X |
 | Silverfish Egg | X | X | X |
 | Tattered Net | X | X | X |
-## Nomad Kits
+## Other
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-## Shipments
-| Item | Usage | Recipe | Other Sources |
-| --- | --- | --- | --- |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
+| Nomad Kit | X | X | X |
+| Wood Shipment | X | X | X |
 ## Trophies
-| Item | Usage | Recipe | Other Sources |
+Fishing trophies are an optional aesthetic collectible that can be enabled in the [guidebook](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started). People credited in the lore were patron supporters during mainline development and/or supportive friends.
+| Item | Rarity | Lore | Requirement |
 | --- | --- | --- | --- |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
-| X | X | X | X |
+| Broken Shovel | Common | "Riches come to those who sing in the mines. - Iran Junction" | - |
+| Cast Iron Pan | Common | "I'm so glad I'm not an idiot. - Piegodofwar" | - |
+| Dirty Gem | Common | "It's not a diamond... It's moissanite! - Chief Executive Admin" | - |
+| Foxtail | Common | "A form of wild barley that dominates grassy areas. - Liquid Exodus" | Fish in Plains biome |
+| Gold Boot | Common | "There's always a bigger boot. - npash" | Fish in Nether dimension. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Soul-Wells) to learn more. |
+| Old Boot | Common | "Going the extra mile tracks a lot of dirt. - ToastyMicah" | - |
+| Stick of Destiny | Common | "This stick has powers unseen... Probably because it has none. - Shouix" | - |
+| Certificate of Skill | Uncommon | "Congratulations! You are the first player to hit 1000 natural deaths per day! - Bearforceuno" | - |
+| Enderic Eye | Uncommon | "Don't stare into the abyss. The abyss hits back. - Visi" | Fish in End dimension |
+| Ruby Geode | Uncommon | "A gem rarer than emerald... A gem lost to time. - notbadkid" | Fish below y=0 |
+| Stained Brush | Uncommon | "Its bristles cling together, bound by its own history. - Prime" | - |
+| Ancient Gear | Rare | "The race of industry has been brought to a crawl. - Galdeveer" | Fish in Open Water + Stronghold |
+| Apple of Origination | Rare | "11 18 11 - TimeDragon" | Open Water |
+| Faded Scroll | Rare | "Thanks for playing!" | Open water |
