@@ -5,8 +5,7 @@ True Survival comes with several new items, all with unique purposes.
 - [Consumables](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#consumables)
 - [Equipment](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#equipment)
 - [Materials](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#materials)
-- [Nomad Kits](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#nomad-kits)
-- [Shipments](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#shipments)
+- [Other](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#other)
 - [Trophies](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#trophies)
 
 ## Consumables
