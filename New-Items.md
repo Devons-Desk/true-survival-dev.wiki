@@ -15,7 +15,7 @@ True Survival comes with several new items, all with unique purposes.
 | Dragon Fruit | Can always be consumed. Consume to gain additional 1 Heart (2 HP). This effect stacks to 3 extra hearts. Consuming will also grant the same effects as an Enchanted Golden Apple. | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 4x Dragon's Breath, 1x Enchanted Golden Apple | - |
 | Gilded Charm | Right-click on piglin to grant them immunity to zombification. Can also be used for [Gilded Bartering](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone#gilded-bartering). | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 8x Gilded Blackstone, 1x Diamond | - |
 | Healing Salve | Can always be consumed. Consume to heal 2 Hearts (4 HP). Also cures poison, wither, and blindness. | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 2x Kelp, 1x Honey Bottle | Nomad trades, Gilded Bartering, Desert Pyramids, Stronghold, Jungle Temple |
-| Hearty Pork | Can always be consumed. Consume to gain 5 minutes of Health Boost I. Gives +10 hunger and 12.8 saturation. If at 20+ health upon consumption, heals player by 2 Hearts (4 HP). | - | [Pig Fattening](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Poop) |
+| Hearty Pork | Can always be consumed. Consume to gain 5 minutes of Health Boost I. Gives +10 hunger and 12.8 saturation. If at 20+ health upon consumption, heals player by 2 Hearts (4 HP). | - | [Pig Fattening](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Fattening) |
 
 ## Equipment
 | Item | Usage | Recipe | Other Sources |
