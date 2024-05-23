@@ -1,8 +1,6 @@
 True Survival Mode can be experienced in many different ways. Other than the comprehensive 100+ feature gamemode experience, you can install legacy versions, customize your True Survival with individual feature modules, and use/disuse the optional resource pack.
 
-<a href="https://modrinth.com/datapack/true-survival" target="_blank"><img alt="modrinth" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png">
-<a href="https://www.patreon.com/devonsdesk" target="_blank" rel="noopener noreferrer"><img alt="patreon-singular" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/donate/patreon-singular_64h.png">
-<a href="https://discord.com/invite/UnNMrdbEPX" target="_blank" rel="noopener noreferrer"><img alt="discord-singular" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/discord-singular_64h.png">
+<a href="https://modrinth.com/datapack/true-survival"target="_blank"rel="noopener noreferrer"><img alt="modrinth" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png"><a href="https://www.patreon.com/devonsdesk" target="_blank" rel="noopener noreferrer"><img alt="patreon-singular" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/donate/patreon-singular_64h.png"><a href="https://discord.com/invite/UnNMrdbEPX" target="_blank" rel="noopener noreferrer"><img alt="discord-singular" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/discord-singular_64h.png">
 
 
 
