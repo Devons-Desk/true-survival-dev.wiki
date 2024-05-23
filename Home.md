@@ -1,5 +1,8 @@
 True Survival Mode can be experienced in many different ways. Other than the comprehensive 100+ feature gamemode experience, you can install legacy versions, customize your True Survival with individual feature modules, and use/disuse the optional resource pack.
 
+![modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png)
+
+
 # **Index**
 
 | --New Survival-- | --Other Mechanics-- | --Misc.-- |
