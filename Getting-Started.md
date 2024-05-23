@@ -1,5 +1,6 @@
-**Getting Started**:
 Upon starting a new world with the True Survival Mode datapack, you’ll notice a few primary differences. Here’s what they mean. 
+
+***
 
 ## **Old Bundle**
 The bundle will help with Minecraft’s early inventory organization. It also contains a single emerald which will be used in True Survival's altered [End Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression).
