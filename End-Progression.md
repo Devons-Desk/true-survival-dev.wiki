@@ -10,7 +10,7 @@ Some of Minecraft's most important items for progressing through Endgame will no
 | Enchanting Table | |
 | Ender Chest | |
 
-Bookshelves now also require nether wood! Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) to learn more.
+Bookshelves now also require nether wood! Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) to learn more about woodcutting.
 
 | Bookshelf |  |
 | --- | --- |
