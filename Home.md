@@ -9,13 +9,13 @@ True Survival Mode can be experienced in many different ways. Other than the com
 
 | --New Survival-- | --Other Mechanics-- | --Misc.-- |
 | --- | --- | --- |
-| [Getting Started](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started) | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) | Mob Loot |
-| [Healing](https://github.com/Devons-Desk/true-survival-dev/wiki/Healing) | [Nomads](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) | Structure Loot |
-| [Hunger Taxes](https://github.com/Devons-Desk/true-survival-dev/wiki/Hunger-Taxes) | [Reworked Bosses](https://github.com/Devons-Desk/true-survival-dev/wiki/Reworked-Bosses) | [Recipes](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes) |
-| [Cravings](https://github.com/Devons-Desk/true-survival-dev/wiki/Cravings) | [Loot Bundles](https://github.com/Devons-Desk/true-survival-dev/wiki/Loot-Bundles) | [Fishing Trophies](https://github.com/Devons-Desk/true-survival-dev/wiki/Fishing-Trophies) |
-| [Lighting](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting) | [Illager Converting](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting) | Creative Tools |
-| [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | [Gilded Blackstone](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone) | [JSON Tags](https://github.com/Devons-Desk/true-survival-dev/wiki/JSON-Tags) |
-| [Woodcutting](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) | [Endchanting](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) | [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items) |
+| [Getting Started](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started) | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) | [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items) |
+| [Healing](https://github.com/Devons-Desk/true-survival-dev/wiki/Healing) | [Nomads](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) | [Recipes](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes) |
+| [Hunger Taxes](https://github.com/Devons-Desk/true-survival-dev/wiki/Hunger-Taxes) | [Reworked Bosses](https://github.com/Devons-Desk/true-survival-dev/wiki/Reworked-Bosses) | [Fishing Trophies](https://github.com/Devons-Desk/true-survival-dev/wiki/Fishing-Trophies) |
+| [Cravings](https://github.com/Devons-Desk/true-survival-dev/wiki/Cravings) | [Loot Bundles](https://github.com/Devons-Desk/true-survival-dev/wiki/Loot-Bundles) | [Admin Tools]() |
+| [Lighting](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting) | [Illager Converting](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting) | [JSON Tags](https://github.com/Devons-Desk/true-survival-dev/wiki/JSON-Tags) |
+| [Iron](https://github.com/Devons-Desk/true-survival-dev/wiki/Iron) | [Gilded Blackstone](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone) | - |
+| [Woodcutting](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) | [Endchanting](https://github.com/Devons-Desk/true-survival-dev/wiki/Custom-Crafting) | - |
 | [Armor](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) | [Fishtraps](https://github.com/Devons-Desk/true-survival-dev/wiki/Fishtraps) | - |
 | [End Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) | [Soul Wells](https://github.com/Devons-Desk/true-survival-dev/wiki/Soul-Wells) | - |
 | [Hardermobs](https://github.com/Devons-Desk/true-survival-dev/wiki/Hardermobs) | [Pig Fattening](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Fattening) | - |
