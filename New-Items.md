@@ -28,7 +28,7 @@ True Survival comes with several new items, all with unique purposes.
 | Spawner Bundles | They have unique textures that vary depending on where you broke the spawner,  | - | Breaking spawners |
 | Spawner Shields | They have unique, uncraftable banner patterns that vary depending on where you broke the spawner, and higher durability than normal shields. | - | Breaking spawners |
 | Viking Axe | Viking Axes are unique variants of the Iron Axe and come with a 50% chance to be enchanted random levels of Sharpness or Looting. | - | [Undead Vikings](https://github.com/Devons-Desk/true-survival-dev/wiki/Hardermobs#skeletons) |
-| War Horn | X | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 1x Goat Horn, 1x Artisan Scrap | Pillager Outposts, Woodland Mansion |
+| War Horn | A horn instrument that can be used to call a pillager raid. Upon putting into your offhand, the horn will break and give the player Bad Omen III. Right-clicking will function as a normal horn. | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 1x Goat Horn, 1x Artisan Scrap | Pillager Outposts, Woodland Mansion |
 
 ## Materials
 | Item | Usage | Recipe | Other Sources |
