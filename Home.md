@@ -2,7 +2,14 @@ True Survival Mode can be experienced in many different ways. Other than the com
 
 <a href="https://modrinth.com/datapack/true-survival" target="_blank" rel="noopener noreferrer"><img alt="modrinth" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png"><a href="https://www.patreon.com/devonsdesk" target="_blank" rel="noopener noreferrer"><img alt="patreon-singular" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/donate/patreon-singular_64h.png"><a href="https://discord.com/invite/UnNMrdbEPX" target="_blank" rel="noopener noreferrer"><img alt="discord-singular" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/discord-singular_64h.png">
 
-
+<details>
+  <summary>
+   🎨<i>Optional Resource Pack</i>🎨
+  </summary>
+  <p>
+    True Survival is designed to have its resource pack completely optional. Immersion and gameplay does not require it (However the resource pack IS recommended). To download, click <a href="https://modrinth.com/resourcepack/devons-datapack-resources"target="_blank" rel="noopener noreferrer">[here]</a>.
+  </p>
+</details>
 
 
 # **Index**
