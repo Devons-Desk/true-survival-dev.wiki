@@ -1,7 +1,8 @@
-Nomads are True Survival's custom wandering traders, aiming to help with exploration. There is one unique Nomad for each dimension, all with their own sets of trades and spawning behavior linked to the dimension in question. Each nomad has unique custom items as well as options for players to sell for emeralds. 
+Nomads are True Survival's custom wandering traders, aiming to help with exploration. There is one unique Nomad for each dimension, all with their own sets of trades and spawning behavior linked to the dimension in question. Each nomad has unique custom items as well as opportunities 
+ to trade for emeralds. 
 
 ### **Goat Horns**
-You can communicate with Nomads using goat horns. Whenever you sound any horn, all Nomads within a 180 block radius will receive the glowing effect. In 5 seconds, they'll also respond to your horn with their own preferred goat horn emanating from their location. You can use this in combination with the glowing effect to track down Nomads. Goat horns are also included in many loot tables. Click [here] to learn more.
+You can communicate with Nomads using goat horns. Whenever you sound any horn, all Nomads within a 180 block radius will receive the glowing effect. In 5 seconds, they'll also respond to your horn with their own preferred goat horn emanating from their location. You can use this in combination with the glowing effect to track down Nomads. Goat horns are included in many loot tables, but you can also craft your own [War Horn](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#equipment).
 
 | Type | Description | Spawning Behavior | Goat Horn |
 | --- | --- | --- | --- |
