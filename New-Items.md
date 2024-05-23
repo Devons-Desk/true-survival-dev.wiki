@@ -15,6 +15,7 @@ True Survival comes with several new items, all with unique purposes.
 | Dragon Fruit | Can always be consumed. Consume to gain additional 1 Heart (2 HP). This effect stacks to 3 extra hearts. Consuming will also grant the same effects as an Enchanted Golden Apple. | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 4x Dragon's Breath, 1x Enchanted Golden Apple | - |
 | Gilded Charm | Right-click on piglin to grant them immunity to zombification. Can also be used for [Gilded Bartering](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone#gilded-bartering). | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 8x Gilded Blackstone, 1x Diamond | - |
 | Healing Salve | Can always be consumed. Consume to heal 2 Hearts (4 HP). Also cures poison, wither, and blindness. | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 2x Kelp, 1x Honey Bottle | Nomad trades, Gilded Bartering, Desert Pyramids, Stronghold, Jungle Temple |
+| Heartbeet | A rare beetroot variant used to fatten pigs. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Fattening) to learn more. | - | Beetroot farming |
 | Hearty Pork | Can always be consumed. Consume to gain 5 minutes of Health Boost I. Gives +10 hunger and 12.8 saturation. If at 20+ health upon consumption, heals player by 2 Hearts (4 HP). | - | [Pig Fattening](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Fattening) |
 
 ## Equipment
@@ -33,7 +34,6 @@ True Survival comes with several new items, all with unique purposes.
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
 | Artisan Scrap | A rare material used for several unique crafting recipes and trades. | - | [Nomad Kits](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#other), [Artisans](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#artisan---evoker), Ancient City, Pillager Outpost, Woodland Mansion, Pillagers in Mansions, Evokers in Mansions, Illusioners |
-| Heartbeet | A rare beetroot variant used to fatten pigs. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Pig-Fattening) to learn more. | - | Beetroot farming |
 | Sea Fragment | Each Elder Guardian will drop a single Sea Fragment. Combining 3 fragments with a Heart of the Sea will allow you to craft a Trident at an [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) | - | Elder Guardians |
 | Silverfish Egg | A rare material containing a young silverfish. Can be traded to [Artisans](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting#artisan---evoker) for infested blocks. | - | Silverfish, Killing Parasite-Infected with wolves, Strongholds  |
 | Tattered Net | Repaired in the [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) to make a [Fishing Net](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#equipment). | - | Ancient City Icebox, Polar Bear Shearing |
