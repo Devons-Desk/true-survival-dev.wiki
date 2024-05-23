@@ -15,6 +15,11 @@ Bookshelves now also require nether wood! Click [here](https://github.com/Devons
 | Bookshelf |  |
 | --- | --- |
 
+## **New Traders**
+[Nomads](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) are True Survival's unique spin on wandering traders. Each will give the player trades for accruing emeralds as well as spending them on useful, integrated tools for exploration. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) to learn more.
+
+[Illager Conversions](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting) are a new villager type that can only be encountered by "converting" an illager. These villagers provide unique, integrated trades that enhance survival. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Illager-Converting) to learn more.
+
 ## **Emerald Loot**
 Nearly all hostile mobs will now drop emeralds if killed directly by a player. The rate and frequency of which will scale depending on 3 factors: Rarity, Difficulty, and Farmability. For example, a very easily farmable mob will likely have the lowest or very low drop rates for emeralds. But a high rarity, high difficulty mob, will drop emeralds relatively more often that its counterparts. Some mob loot tables have been changed outside of just emeralds. Click [here] to learn more.
 - _In percentage chance loot tables, the looting enchantment increases the chance of drop by 3% per level of looting._
