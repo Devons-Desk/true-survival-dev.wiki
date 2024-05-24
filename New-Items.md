@@ -1,6 +1,8 @@
 
 # NEW ITEMS
 True Survival comes with several new items, all with unique purposes.
+
+(_Reminder: True Survival uses an [optional resource pack](https://modrinth.com/resourcepack/devons-datapack-resources). While gameplay is still immersive, custom textures won't load if not applied._) 
 ### Contents:
 - [Consumables](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#consumables)
 - [Equipment](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items#equipment)
