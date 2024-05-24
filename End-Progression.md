@@ -6,13 +6,13 @@ Some of Minecraft's most important items for progressing through Endgame will no
 
 | Change | Recipe |
 | --- | --- |
-| Eye of Ender | |
-| Enchanting Table | |
-| Ender Chest | |
+| Eye of Ender | ![Eye of Ender](https://i.imgur.com/NVYHOKJ.png) |
+| Enchanting Table | ![Enchanting Table](https://i.imgur.com/S5k7dhO.png) |
+| Ender Chest | ![Ender Chest](https://i.imgur.com/U1tqUUl.png) |
 
-Bookshelves now also require nether wood! Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) to learn more about woodcutting.
+Bookshelves now also require nether wood (either warped or crimson)! Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Woodcutting) to learn more about woodcutting.
 
-| Bookshelf |  |
+| Bookshelf | ![Bookshelf](https://i.imgur.com/JBIhBdd.png) |
 | --- | --- |
 
 ## **New Traders**
