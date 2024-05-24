@@ -6,9 +6,9 @@ Iron has been more integrated with True Survival's mainline progression. This in
 
 | Change | Recipe |
 | --- | --- |
-| Shield | |
-| Chain | |
-| Chainmail (all) | |
+| Shield | ![Shield](https://i.imgur.com/Bh4tCiX.png) |
+| Chain | ![Chain](https://i.imgur.com/aSTyRQh.png) |
+| Chainmail (all) | ![Chainmail](https://i.imgur.com/GQWMqQo.png) |
 
 ## **Prospecting**
 
