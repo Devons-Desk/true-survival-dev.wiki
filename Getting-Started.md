@@ -2,8 +2,8 @@ Upon starting a new world with the True Survival Mode datapack, you’ll notice 
 
 ## **Old Bundle**
 The bundle will help with Minecraft’s early inventory organization. It also contains a single emerald which will be used in True Survival's altered [End Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression).
-## **The Dev Diary** 
-This in-game book contains abbreviated information surrounding True Survival gameplay as well as a config page.
+## **The Dev Diary**
+This in-game book contains abbreviated information surrounding True Survival gameplay as well as a config page. ![The Dev Diary](https://i.imgur.com/WckkWFF.png)
 ### **Config**
 You can enable/disable certain features of True Survival Mode on the Config pages of the The Dev Diary. These can only be activated if cheats are enabled and/or you are a server operator. 
 - <ins>NaturalRegeneration</ins> (Default = **Disabled**): The NaturalRegeneration gamerule is replaced by a new [Healing](https://github.com/Devons-Desk/true-survival-dev/wiki/Healing) & [Hunger](https://github.com/Devons-Desk/true-survival-dev/wiki/Hunger-Taxes) system. The setting exists for players wishing to opt out of this new system.
