@@ -6,7 +6,7 @@ Torch acquisition has been altered to give tiered progression in your ability to
 
 | Progression Tier + Method | Recipe | Item Tag |
 | --- | --- | --- |
-| #1: Campfire | Campfires are important in True Survival for several reasons. In the case of lighting, you can convert sticks and wooden tools into single torches. | Stick, Wooden Pickaxe, Wooden Sword, Wooden Axe, Wooden Shovel, Wooden Hoe |
+| #1: Campfire | Campfires are key in True Survival. For lighting, you can convert sticks and wooden tools into single torches. | Stick, Wooden Pickaxe, Wooden Sword, Wooden Axe, Wooden Shovel, Wooden Hoe |
 | #2: Kindling | ![Torch1](https://i.imgur.com/wtefd15.png) | Grass OR Seagrass, Paper, Moss Carpet, Vines, Ferns, Dried Kelp |
 | #3: Blaze Powder | ![Torch2](https://i.imgur.com/FiUtdTQ.png) | - |
 
