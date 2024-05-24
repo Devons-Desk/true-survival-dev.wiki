@@ -13,7 +13,7 @@ True Survival comes with several new items, all with unique purposes.
 ## Consumables
 | Item | Usage | Recipe | Other Sources |
 | --- | --- | --- | --- |
-| Artisan's Brew | Can always be consumed. Consume to gain 4 minutes of Haste I and Fire Resistance. Gives +8 hunger and +13.2 saturation. | - | Strider Jockey |
+| Artisan's Brew ![Artisan's Brew](https://i.imgur.com/gbVKKkc.png) | Can always be consumed. Consume to gain 4 minutes of Haste I and Fire Resistance. Gives +8 hunger and +13.2 saturation. | - | Strider Jockey |
 | Dragon Fruit ![Dragon Fruit](https://i.imgur.com/ggWnM9T.png) | Can always be consumed. Consume to gain additional 1 Heart (2 HP). This effect stacks to 3 extra hearts. Consuming will also grant the same effects as an Enchanted Golden Apple. | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 4x Dragon's Breath, 1x Enchanted Golden Apple | - |
 | Gilded Charm ![Gilded Charm](https://i.imgur.com/PgPraSe.png) | Right-click on piglin to grant them immunity to zombification. Can also be used for [Gilded Bartering](https://github.com/Devons-Desk/true-survival-dev/wiki/Gilded-Blackstone#gilded-bartering). | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 8x Gilded Blackstone, 1x Diamond | - |
 | Healing Salve ![Healing Salve](https://i.imgur.com/nrAm4Iv.png) | Can always be consumed. Consume to heal 2 Hearts (4 HP). Also cures poison, wither, and blindness. | [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench) - 2x Kelp, 1x Honey Bottle | Nomad trades, Gilded Bartering, Desert Pyramids, Stronghold, Jungle Temple |
