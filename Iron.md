@@ -2,7 +2,7 @@ Iron economy has received new sources, uses, and more in True Survival.
 
 ## **New Uses**
 
-Iron has been more integrated with True Survival's mainline progression. This includes recipes, trades, and more. Click [here] to read about the Spelunker nomad, one of True Survival's unique wandering traders. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) to learn about the new uses for chainmail and other armor.
+Iron has been more integrated with True Survival's mainline progression. This includes recipes, trades, and more. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Nomads) to read about the Spelunker nomad, one of True Survival's unique wandering traders. Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/Armor) to learn about the new uses for chainmail and other armor.
 
 | Change | Recipe |
 | --- | --- |
@@ -23,4 +23,4 @@ Prospecting is a new means of iron income in True Survival. Breaking stone or de
 
 Iron golems now only drop their iron ingots if killed directly by a player. Iron golem loot has been edited to encourage more immersive and intuitive gameplay.
 - If you'd like to disable this feature in the main datapack, it's quite simple. 
-- Open the pack and follow this file path: data>minecraft>loot_tables>entities>iron_golem.json. Then delete 'iron_golem.json'. Reload your world with the edited datapack and you're good to go.
+- Open the [Dev Diary config page](https://github.com/Devons-Desk/true-survival-dev/wiki/Getting-Started#config). Select the [x] option next to the "Iron Golem Nerf"
