@@ -11,32 +11,32 @@ True Survival adds many recipes, altering progression but also increasing qualit
 
 ## Meta Progression
 ### Endgame
-| Item | Recipe | Station |
-| --- | --- | --- |
-| Eye of Ender | ![Eye of Ender](https://i.imgur.com/NVYHOKJ.png) | Crafting Table |
-| Enchanting Table | ![Enchanting Table](https://i.imgur.com/S5k7dhO.png) | Crafting Table |
-| Ender Chest | ![Ender Chest](https://i.imgur.com/U1tqUUl.png) | Crafting Table |
-| Bookshelf | ![Bookshelf](https://i.imgur.com/JBIhBdd.png) | Crafting Table |
-
-(_The bookshelf recipe is crafted with any nether wood: Warped or Crimson_)
+| Item | Recipe | Station | Tags |
+| --- | --- | --- | --- |
+| Eye of Ender | ![Eye of Ender](https://i.imgur.com/NVYHOKJ.png) | Crafting Table | - |
+| Enchanting Table | ![Enchanting Table](https://i.imgur.com/S5k7dhO.png) | Crafting Table | - |
+| Ender Chest | ![Ender Chest](https://i.imgur.com/U1tqUUl.png) | Crafting Table | - |
+| Bookshelf | ![Bookshelf](https://i.imgur.com/JBIhBdd.png) | Crafting Table | bookshelf_wood |
 
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) to learn more about True Survival's end progression.
 
 ### Iron
-| Item | Recipe | Station |
-| --- | --- | --- |
-| Shield | ![Shield](https://i.imgur.com/Bh4tCiX.png) | Crafting Table |
-| Chain | ![Chain](https://i.imgur.com/aSTyRQh.png) | Crafting Table |
-| Chainmail (all) | ![Chainmail](https://i.imgur.com/GQWMqQo.png) | Crafting Table |
+| Item | Recipe | Station | Tags |
+| --- | --- | --- | --- |
+| Shield | ![Shield](https://i.imgur.com/Bh4tCiX.png) | Crafting Table | planks |
+| Chain | ![Chain](https://i.imgur.com/aSTyRQh.png) | Crafting Table | - |
+| Chainmail (all) | ![Chainmail](https://i.imgur.com/GQWMqQo.png) | Crafting Table | - |
 
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/iron) to learn more about True Survival's iron rework.
 
 ### Lighting
-| Item | Recipe | Station |
-| --- | --- | --- |
-| Torch (x1) | Sticks or any wooden tools can be converted into torches. | Campfire |
-| Torch (x4) | ![Torch x4](https://i.imgur.com/wtefd15.png) | Crafting Table |
-| Torch (x6) | ![Torch x6](https://i.imgur.com/FiUtdTQ.png) | Crafting Table |
+| Item | Recipe | Station | Tags |
+| --- | --- | --- | --- |
+| Torch (x1) | Sticks or any wooden tools can be converted into torches. | Campfire | wooden_tools |
+| Torch (x4) | ![Torch x4](https://i.imgur.com/wtefd15.png) | Crafting Table | kindling |
+| Torch (x6) | ![Torch x6](https://i.imgur.com/FiUtdTQ.png) | Crafting Table | - |
+
+(_Grass in the x4 recipe can be replaced with any [Kindling](https://github.com/Devons-Desk/true-survival-dev/wiki/Lighting)_)
 
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to learn more about True Survival's lighting rework.
 
