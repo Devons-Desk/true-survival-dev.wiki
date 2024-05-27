@@ -1,5 +1,5 @@
 # Recipes
-True Survival adds many recipes, altering progression but also increasing quality-of-life. 
+True Survival adds many recipes, altering progression but also increasing quality-of-life. All new recipes are also added to the player's in-game recipe book for more convenient reference.
 
 ### Contents:
 - [Meta Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#meta-progression)
