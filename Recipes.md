@@ -10,7 +10,7 @@ True Survival adds many recipes, altering progression but also increasing qualit
 - [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#new-items)
 
 ## Meta Progression
-### End Progression
+### Endgame
 | Item | Recipe | Station |
 | --- | --- | --- |
 | Eye of Ender | ![Eye of Ender](https://i.imgur.com/NVYHOKJ.png) | Crafting Table |
@@ -22,12 +22,23 @@ True Survival adds many recipes, altering progression but also increasing qualit
 
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) to learn more about True Survival's end progression.
 
-### Iron Rework
+### Iron
 | Item | Recipe | Station |
 | --- | --- | --- |
 | Shield | ![Shield](https://i.imgur.com/Bh4tCiX.png) | Crafting Table |
 | Chain | ![Chain](https://i.imgur.com/aSTyRQh.png) | Crafting Table |
 | Chainmail (all) | ![Chainmail](https://i.imgur.com/GQWMqQo.png) | Crafting Table |
+
+Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/iron) to learn more about True Survival's iron rework.
+
+### Lighting
+| Item | Recipe | Station |
+| --- | --- | --- |
+| Shield | ![Shield](https://i.imgur.com/Bh4tCiX.png) | Crafting Table |
+| Chain | ![Chain](https://i.imgur.com/aSTyRQh.png) | Crafting Table |
+| Chainmail (all) | ![Chainmail](https://i.imgur.com/GQWMqQo.png) | Crafting Table |
+
+Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to learn more about True Survival's lighting rework.
 
 ## Quality-of-Life
 
