@@ -2,11 +2,11 @@
 True Survival adds many recipes, altering progression but also increasing quality-of-life. 
 
 ### Contents:
-- [Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#progression)
+- [Meta Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#meta-progression)
 - [QOL](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#quality-of-life)
 - [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#new-items)
 
-## Progression
+## Meta Progression
 | Item | Recipe | Station |
 | --- | --- | --- |
 | Eye of Ender | ![Eye of Ender](https://i.imgur.com/NVYHOKJ.png) | Crafting Table |
