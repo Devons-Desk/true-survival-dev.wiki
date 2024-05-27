@@ -2,9 +2,9 @@
 True Survival adds many recipes, altering progression but also increasing quality-of-life. 
 
 ### Contents:
-- [Progression]()
-- [QOL]()
-- [New Items]()
+- [Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#progression)
+- [QOL](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#quality-of-life)
+- [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#new-items)
 
 ## Progression
 | Item | Recipe | Station |
