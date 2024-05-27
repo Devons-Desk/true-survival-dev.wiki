@@ -18,6 +18,8 @@ True Survival adds many recipes, altering progression but also increasing qualit
 | Ender Chest | ![Ender Chest](https://i.imgur.com/U1tqUUl.png) | Crafting Table | - |
 | Bookshelf | ![Bookshelf](https://i.imgur.com/JBIhBdd.png) | Crafting Table | bookshelf_wood |
 
+(_Bookshelves are crafted with either Warped or Crimson planks._)
+
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) to learn more about True Survival's end progression.
 
 ### Iron
