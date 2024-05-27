@@ -3,10 +3,14 @@ True Survival adds many recipes, altering progression but also increasing qualit
 
 ### Contents:
 - [Meta Progression](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#meta-progression)
+  - [Endgame]()
+  - [Iron]()
+  - [Lighting]()
 - [QOL](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#quality-of-life)
 - [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#new-items)
 
 ## Meta Progression
+### End Progression
 | Item | Recipe | Station |
 | --- | --- | --- |
 | Eye of Ender | ![Eye of Ender](https://i.imgur.com/NVYHOKJ.png) | Crafting Table |
@@ -14,6 +18,13 @@ True Survival adds many recipes, altering progression but also increasing qualit
 | Ender Chest | ![Ender Chest](https://i.imgur.com/U1tqUUl.png) | Crafting Table |
 
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/End-Progression) to learn more about True Survival's end progression.
+
+### Iron Rework
+| Item | Recipe | Station |
+| --- | --- | --- |
+| Shield | ![Shield](https://i.imgur.com/Bh4tCiX.png) | Crafting Table |
+| Chain | ![Chain](https://i.imgur.com/aSTyRQh.png) | Crafting Table |
+| Chainmail (all) | ![Chainmail](https://i.imgur.com/GQWMqQo.png) | Crafting Table |
 
 ## Quality-of-Life
 
