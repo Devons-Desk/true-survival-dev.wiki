@@ -34,9 +34,9 @@ Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/iron) to lear
 ### Lighting
 | Item | Recipe | Station |
 | --- | --- | --- |
-| Shield | ![Shield](https://i.imgur.com/Bh4tCiX.png) | Crafting Table |
-| Chain | ![Chain](https://i.imgur.com/aSTyRQh.png) | Crafting Table |
-| Chainmail (all) | ![Chainmail](https://i.imgur.com/GQWMqQo.png) | Crafting Table |
+| Torch (x1) | Sticks or any wooden tools can be converted into torches. | Campfire |
+| Torch (x4) | ![Torch x4](https://i.imgur.com/wtefd15.png) | Crafting Table |
+| Torch (x6) | ![Torch x6](https://i.imgur.com/FiUtdTQ.png) | Crafting Table |
 
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to learn more about True Survival's lighting rework.
 
