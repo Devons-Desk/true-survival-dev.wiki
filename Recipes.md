@@ -45,9 +45,10 @@ Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/iron) to lear
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to learn more about True Survival's lighting rework.
 
 ## Quality-of-Life
+
 ### Crafting Table
 | Item | Recipe | Tags |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Beenest | ![Beenest](https://i.imgur.com/DvJlsd9.png) | - |
 | Bundle | ![Bundle](https://i.imgur.com/TjwarBL.png) | - |
 | Arrow | ![Arrow](https://i.imgur.com/ASxbjI2.png) | arrowheads |
