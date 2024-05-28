@@ -54,3 +54,4 @@ Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to 
 
 
 ## New Items
+True Survival adds several [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items), some of which are crafted using the [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench). 
