@@ -43,5 +43,14 @@ Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/iron) to lear
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to learn more about True Survival's lighting rework.
 
 ## Quality-of-Life
+| Item | Recipe | Station | Tags |
+| --- | --- | --- | --- |
+| Beenest | ![Beenest](https://i.imgur.com/DvJlsd9.png) | Crafting Table | - |
+| Bundle | ![Bundle](https://i.imgur.com/TjwarBL.png) | Crafting Table | - |
+| Arrow | ![Arrow](https://i.imgur.com/ASxbjI2.png) | Crafting Table | arrowheads |
+| Spectral Arrow | ![Spectral Arrow](https://i.imgur.com/WErzEZP.png) | Crafting Table | - |
+| Slime Ball | ![Slime Ball](https://i.imgur.com/uTf6mkE.png) | Crafting Table | - |
+| Stem Planks | ![Stem Planks](https://i.imgur.com/0NvLunK.png) | Crafting Table | - |
+
 
 ## New Items
