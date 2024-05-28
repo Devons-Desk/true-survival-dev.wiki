@@ -55,6 +55,12 @@ Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to 
 | Spectral Arrow | ![Spectral Arrow](https://i.imgur.com/WErzEZP.png) | - |
 | Slime Ball | ![Slime Ball](https://i.imgur.com/uTf6mkE.png) | - |
 | Stem Planks | ![Stem Planks](https://i.imgur.com/0NvLunK.png) | - |
+| Sugar | ![Sugar](https://i.imgur.com/8tfYoWh.png) | - |
+| Jack O' Lantern | ![Jack O' Lantern](https://i.imgur.com/feivQvg.png) | lights |
+| Black Dye | ![Black Dye](https://i.imgur.com/i7tEG5e.png) | coals |
+| Dispenser | ![Dispenser](https://i.imgur.com/c3zUGln.png) | - |
+| Mossy Cobblestone | ![Mossy Cobblestone](https://i.imgur.com/wP8uNfR.png) | - |
+| Mossy Stone Bricks | ![Mossy Stone Bricks](https://i.imgur.com/J03FEnB.png) | - |
 
 ### Cooking
 | Item | Recipe | Station | Tags |
