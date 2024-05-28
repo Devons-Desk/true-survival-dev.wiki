@@ -54,7 +54,7 @@ Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to 
 | Arrow | ![Arrow](https://i.imgur.com/ASxbjI2.png) | arrowheads |
 | Spectral Arrow | ![Spectral Arrow](https://i.imgur.com/WErzEZP.png) | - |
 | Slime Ball | ![Slime Ball](https://i.imgur.com/uTf6mkE.png) | - |
-| Stem Planks | ![Stem Planks](https://i.imgur.com/0NvLunK.png) | - |
+| Stem Planks (Crimson/Warped) | ![Stem Planks](https://i.imgur.com/0NvLunK.png) | - |
 | Sugar | ![Sugar](https://i.imgur.com/8tfYoWh.png) | - |
 | Jack O' Lantern | ![Jack O' Lantern](https://i.imgur.com/feivQvg.png) | lights |
 | Black Dye | ![Black Dye](https://i.imgur.com/i7tEG5e.png) | coals |
