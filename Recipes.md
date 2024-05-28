@@ -7,6 +7,8 @@ True Survival adds many recipes, altering progression but also increasing qualit
   - [Iron]()
   - [Lighting]()
 - [QOL](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#quality-of-life)
+  - [Crafting Table]()
+  - [Cooking]()
 - [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#new-items)
 
 ## Meta Progression
@@ -43,15 +45,25 @@ Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/iron) to lear
 Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to learn more about True Survival's lighting rework.
 
 ## Quality-of-Life
+### Crafting Table
+| Item | Recipe | Tags |
+| --- | --- | --- | --- |
+| Beenest | ![Beenest](https://i.imgur.com/DvJlsd9.png) | - |
+| Bundle | ![Bundle](https://i.imgur.com/TjwarBL.png) | - |
+| Arrow | ![Arrow](https://i.imgur.com/ASxbjI2.png) | arrowheads |
+| Spectral Arrow | ![Spectral Arrow](https://i.imgur.com/WErzEZP.png) | - |
+| Slime Ball | ![Slime Ball](https://i.imgur.com/uTf6mkE.png) | - |
+| Stem Planks | ![Stem Planks](https://i.imgur.com/0NvLunK.png) | - |
+
+### Cooking
 | Item | Recipe | Station | Tags |
 | --- | --- | --- | --- |
-| Beenest | ![Beenest](https://i.imgur.com/DvJlsd9.png) | Crafting Table | - |
-| Bundle | ![Bundle](https://i.imgur.com/TjwarBL.png) | Crafting Table | - |
-| Arrow | ![Arrow](https://i.imgur.com/ASxbjI2.png) | Crafting Table | arrowheads |
-| Spectral Arrow | ![Spectral Arrow](https://i.imgur.com/WErzEZP.png) | Crafting Table | - |
-| Slime Ball | ![Slime Ball](https://i.imgur.com/uTf6mkE.png) | Crafting Table | - |
-| Stem Planks | ![Stem Planks](https://i.imgur.com/0NvLunK.png) | Crafting Table | - |
-
+| Blackstone | Andeseite, Granite, or Diorite | Furnace, Blast Furnace | blackstone_smeltable |
+| Glass | Sand | Blast Furnace | - |
+| Smooth Sandstone | Sandstone | Blast Furnace | - |
+| Smooth Red Sandstone | Red Sandstone | Blast Furnace | - |
+| Stone | Cobblestone | Blast Furnace | - |
+| Smooth Stone | Stone | Blast Furnace | - |
 
 ## New Items
 True Survival adds several [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items), some of which are crafted using the [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench). 
