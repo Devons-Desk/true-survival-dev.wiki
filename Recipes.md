@@ -7,8 +7,8 @@ True Survival adds many recipes, altering progression but also increasing qualit
   - [Iron]()
   - [Lighting]()
 - [QOL](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#quality-of-life)
-  - [Crafting Table]()
-  - [Cooking]()
+  - [Crafting Table](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#crafting-table)
+  - [Cooking](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#cooking)
 - [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/Recipes#new-items)
 
 ## Meta Progression
