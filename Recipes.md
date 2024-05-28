@@ -71,6 +71,9 @@ Click [here](https://github.com/Devons-Desk/true-survival-dev/wiki/lighting) to 
 | Smooth Red Sandstone | Red Sandstone | Blast Furnace | - |
 | Stone | Cobblestone | Blast Furnace | - |
 | Smooth Stone | Stone | Blast Furnace | - |
+| Hide | Rotten Flesh | Campfire | - |
+| Red Dye | Sweet Berries | Furnace, Smoker | - |
+| Dead Bush | Saplings | Smoker | saplings |
 
 ## New Items
 True Survival adds several [New Items](https://github.com/Devons-Desk/true-survival-dev/wiki/New-Items), some of which are crafted using the [Artisan's Workbench](https://github.com/Devons-Desk/true-survival-dev/wiki/Artisan's-Workbench). 
